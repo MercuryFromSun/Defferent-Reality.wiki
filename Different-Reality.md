@@ -1,0 +1,1 @@
+This white paper describes the principles of the investment platform within the blockchain, unlike traditional funds - the blockchain allows you to maintain full transparency thanks to an open ledger and provides more opportunities, especially after tokenization of all existing assets on planet earth
